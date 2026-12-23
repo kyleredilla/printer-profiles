@@ -14,6 +14,7 @@ Last synced from the slicers: **2026-11-23** (ElegooSlicer user presets + Downlo
 | Siraya TPU Air - Dense 240 Logo | Elegoo TPU 95A @EN4 Series | Logo-only: flow 0.50, retraction 0.8 mm @ 25 (deretract 15), wipe 1.5 mm, Z-hop 0.2. | testing | [R22 horizontal stabilizer cover](https://claude.ai/chat/66a8d21c-e0f8-4cdc-9447-bed9be27920d) |
 | Siraya TPU Air - Surface 230 | Elegoo TPU 95A @EN4 Series | splice_inlay v4 surface/logo layers. 230 °C, **flow 0.72** (changed by hand from 0.60; reason not recorded), retraction 0.8, wipe 1.5, Z-hop 0.2. | testing | [Multicolor TPU logo printing](https://claude.ai/chat/a6701a89-15db-4018-8db1-fb87bd4eb8a4) |
 | Elegoo PLA+ @EN4 - Overhang Cool 60 | Elegoo PLA+ @EN4 Series | Overhang/bridge/support-interface fan 60 %, fan off for layers 1–3, full at 6. For the dart box base back plate. | active | [Dart box rework in Fusion 360](https://claude.ai/chat/d8768692-00b6-4a82-bbe1-549cfc11935a) |
+| Siraya TPU Air - Foam 270 | Elegoo TPU 95A @EN4 Series | Max foam for the ice-rod grip. 270 °C, **flow 0.45** (cube-calibrated; 0.32/0.35 gave the same thin wall), no retraction, bed 40. | active | Claude chat "Printed ice fishing rod" (2026-12-23) |
 | Siraya TPU Air | Elegoo TPU 95A @EN4 Series | Your Sept experiment: 260 °C foamed, flow 0.6, no retraction. | legacy | your own (2026-09-12) |
 
 ### Process presets
@@ -25,6 +26,7 @@ Last synced from the slicers: **2026-11-23** (ElegooSlicer user presets + Downlo
 | 0.24mm Tall Part - Adapter RevB @Elegoo N4Plus 0.4 nozzle | 0.24mm Draft @Elegoo N4Plus 0.4 nozzle | Tall PETG parts: 3 walls, organic tree supports, 10 mm brim, reduced accel, walls 80/120. | active | [Printing with PLA advice](https://claude.ai/chat/55c2e0c1-71c2-41d6-a611-69e7294c37bd) |
 | 0.25mm Dart Box PLA test @Elegoo N4Plus 0.4 nozzle | 0.24mm Draft @Elegoo N4Plus 0.4 nozzle | Dart box fit tests in PLA: 0.25 mm layers, 5 walls, no supports, bridges 35, walls 120/180. | testing | [Printing with PLA advice](https://claude.ai/chat/55c2e0c1-71c2-41d6-a611-69e7294c37bd) |
 | Dart box PETG (`Dart_Box_PETG_N4Plus.json`) | 0.24mm Draft @Elegoo N4Plus 0.4 nozzle | Final PETG dart box. **Never saved; no JSON exists.** The full settings record is in its note. | missing | [Printing with PLA advice](https://claude.ai/chat/55c2e0c1-71c2-41d6-a611-69e7294c37bd) |
+| Siraya TPU Air - Tall Grip | 0.20mm Standard @Elegoo N4Plus 0.4 nozzle | Tall soft TPU parts (ice-rod grip, ~200 mm): 3 walls, gyroid 25 %, 8 mm brim, accel 1000–1500, travel 150, draft shield off, aligned seam. Pair with Foam 270. | testing | Claude chat "Printed ice fishing rod" (2026-12-23) |
 | Siraya TPU Air | 0.20mm Standard @Elegoo N4Plus 0.4 nozzle | Your Sept experiment: TPU speeds (20/30), supports on. | legacy | your own (2026-09-12) |
 | 0.20mm Standard @Elegoo N4Plus 0.4 nozzle - Copy | 0.20mm Standard @Elegoo N4Plus 0.4 nozzle | Standard with supports on. Purpose unrecorded. | legacy | your own (2026-06-21) |
 
