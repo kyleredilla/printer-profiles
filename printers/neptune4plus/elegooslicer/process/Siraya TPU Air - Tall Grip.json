@@ -14,7 +14,7 @@
  "wall_loops": "3",
  "top_shell_layers": "4",
  "bottom_shell_layers": "4",
- "sparse_infill_density": "25%",
+ "sparse_infill_density": "30%",
  "sparse_infill_pattern": "gyroid",
  "enable_support": "0",
  "brim_type": "outer_only",

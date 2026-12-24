@@ -14,7 +14,7 @@ Tall, thin, soft TPU part on the bed-slinger Neptune in a drafty hangar. Built f
 | Setting | Parent / before | Value | Why |
 |---|---|---|---|
 | Wall loops | stock | 3 | Grip design: 3 walls + infill gives an even squish. |
-| Sparse infill | stock | 25 % gyroid | Gyroid compresses evenly in all directions. Raise for firmer, lower for softer. |
+| Sparse infill | stock | **30 %** gyroid (was 25 %) | Gyroid compresses evenly in all directions. 25 % felt a little too soft/fluffy in the first printed grip (2026-12-23), so raised to 30 %. Raise for firmer, lower for softer. |
 | Top / bottom shell layers | stock | 4 / 4 | Ends are thin rings around the bore. |
 | Brim | stock | 8 mm outer only, 0.1 mm gap | Widens a 28.6 mm footprint for a ~200 mm part. |
 | Skirt | stock | 1 loop, 4 mm | Priming. |
@@ -28,4 +28,5 @@ Tall, thin, soft TPU part on the bed-slinger Neptune in a drafty hangar. Built f
 | Supports | stock | off | Cord underside is 45°; bore is vertical. |
 
 ## To verify
+- First full grip printed 2026-12-23 at 25 % with Foam 270: came out well, slightly too soft; bore (12.7 mm) slid on a bit loose, so the CAD bore is now 12.6 mm. Reprint at 30 % to confirm.
 - First print of the 50 mm fit-test section and the full grip. Watch the first 20–30 mm for sway or nozzle bumps.
