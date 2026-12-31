@@ -47,6 +47,7 @@ Export again from Rocket Slicer whenever a preset changes and run `ingest`.
 | Name | Copied from | Purpose / key settings | Status | Origin |
 |---|---|---|---|---|
 | Siraya Tech TPU Air - FS3 250C | PETG template | TPU Air, plastic only. 250 °C, flow 0.60, bed 40, no retraction or Z-hop (incl. tool change), fan 100, 8 mm³/s. | active | [Fiberseeker TPU profile setup](https://claude.ai/chat/4eea174a-e2b5-4b56-9399-7a021f574900) |
+| PETG - FS3 245C Small Parts | Stock PETG values (rebuilt) | Small threaded parts. 245 °C, bed 75, flow 1.00, retraction 1 mm @ 30, fan 30/60. | testing | Claude chat, AN caps (2026-12-30) |
 
 ### Print profiles
 
@@ -54,6 +55,7 @@ Export again from Rocket Slicer whenever a preset changes and run `ingest`.
 |---|---|---|---|---|
 | Siraya Tech TPU Air 0.2 mm | TPU Air - FS3 250C | Speedy. 20–40 mm/s, no layer-change retract or Z-hop, clog sensor off for the job (start/end G-code). PA still 0.06. | active | [TPU Air filament setup](https://claude.ai/chat/63882b13-8f59-4af6-aecd-04838b89ac69) → [Fiberseeker TPU profile setup](https://claude.ai/chat/4eea174a-e2b5-4b56-9399-7a021f574900) |
 | FS PET GF 0.2 mm - vacuum adapter | PET GF (`05530460…`, not in repo) | Speedy. 8 walls, walls 80/120, 12-loop brim, 5 bottom layers. Replaced your "FS PET GF 0.2 mm" copy; stock template untouched. | active | [Vacuum hose adapter design](https://claude.ai/chat/84a5679a-ee14-4c19-96aa-f3e2d681614c) |
+| PETG 0.15 mm - AN caps | PETG - FS3 245C Small Parts | Speedy. 0.15 mm layers, 10 walls, walls 60/90, 5-loop brim, no supports. | testing | Claude chat, AN caps (2026-12-30) |
 
 ## Related tools (not profiles)
 
