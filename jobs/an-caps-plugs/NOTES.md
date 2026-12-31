@@ -36,6 +36,20 @@ Each size has at least the clearance of the 10AN cap that fit: about 0.22 mm on 
 
 The 3AN original has 0.20 mm on the major diameter but only 0.28 mm on the pitch diameter, so it may be snug. Not changed yet.
 
+## Fitted plugs, scaled from the original models (2026-12-31, not printed)
+
+The originals have only about 0.05 mm of pitch-diameter clearance on most sizes (0.12 mm on 6AN), so X and Y are reduced for about 0.30 mm. That target is an estimate. Z stays at 100 % because the thread pitch is already correct.
+
+| Plug | XY scale | Major diameter |
+|---|---|---|
+| 4AN | 97.48 % | 10.73 mm |
+| 6AN | 98.67 % | 13.90 mm |
+| 8AN | 98.61 % | 18.67 mm |
+| 10AN | 98.82 % | 21.84 mm |
+| 12AN | 99.04 % | 26.59 mm |
+
+Full-bed layout: 6 caps and 6 plugs of each size, 4AN to 12AN (60 parts), at least 9 mm apart. Up to about 480 g of PETG plus brims and skirt.
+
 ## Prints
 | Date | Result | Measured / observed | Change for next time |
 |---|---|---|---|
