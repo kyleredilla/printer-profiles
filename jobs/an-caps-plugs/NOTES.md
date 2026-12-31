@@ -26,3 +26,4 @@ Clearance differs between sizes, so test each one before scaling it.
 |---|---|---|---|
 | 2026-12-30 | First layers failed (first version of the profile) | Blobs, strings and a gap in the first layers; cause not confirmed | Brim added; first-layer and bottom flow lowered; first layer slowed; fan starts sooner; clean nozzle |
 | 2026-12-30 | 10AN cap finished | Slightly too tight; little or no raised edge felt at the seam | Test the 101 % XY model, or chase the thread with a 7/8-14 UNF bottoming tap |
+| 2026-12-30 | 10AN cap at 101 % XY finished | Appears to fit well | Use 101 % XY for 10AN caps; test the other sizes separately |
