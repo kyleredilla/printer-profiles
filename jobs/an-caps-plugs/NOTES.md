@@ -21,6 +21,21 @@ Not for flight or pressurized lines. Fit only to cool engines.
 
 Clearance differs between sizes, so test each one before scaling it.
 
+## Fitted caps, scaled from the original models
+
+Each size has at least the clearance of the 10AN cap that fit: about 0.22 mm on the major diameter and 0.55 mm on the pitch diameter. The 8, 12 and 16AN originals were stretched 0.5-0.7 % in height, so Z is scaled back to correct the thread pitch.
+
+| Cap | Thread | XY scale | Z scale | Major clearance | Pitch-diameter clearance | Status |
+|---|---|---|---|---|---|---|
+| 4AN | 7/16-20 | 102.31 % | 100 % | 0.26 mm | 0.55 mm | not printed |
+| 6AN | 9/16-18 | 101.52 % | 100 % | 0.22 mm | 0.63 mm | not printed |
+| 8AN | 3/4-16 | 101.52 % | 99.30 % | 0.43 mm | 0.55 mm | not printed |
+| 10AN | 7/8-14 | 101 % | 100 % | 0.22 mm | 0.55 mm | appears to fit well |
+| 12AN | 1 1/16-12 | 100.29 % | 99.50 % | 0.22 mm | 0.58 mm | not printed |
+| 16AN | 1 5/16-12 | 100.65 % | 99.40 % | 0.28 mm | 0.55 mm | not printed |
+
+The 3AN original has 0.20 mm on the major diameter but only 0.28 mm on the pitch diameter, so it may be snug. Not changed yet.
+
 ## Prints
 | Date | Result | Measured / observed | Change for next time |
 |---|---|---|---|
